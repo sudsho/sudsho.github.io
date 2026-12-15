@@ -79,10 +79,10 @@
           <h2>Professional Experience</h2>
 
           <div class="timeline-item">
-            <div class="timeline-date">Current</div>
+            <div class="timeline-date">Dec 2026 &ndash; Present</div>
             <div class="timeline-content">
               <h4>Senior Data Scientist</h4>
-              <h5>Michigan Medicine, University of Michigan &bull; Ann Arbor, MI</h5>
+              <h5>Michigan Medicine &middot; Full-time &bull; Ann Arbor, Michigan, United States</h5>
               <ul>
                 <li>Developing <strong>foundational AI models</strong> to advance <strong>ECG-based detection and endotyping of cardiometabolic diseases</strong>, with a particular focus on <strong>women's cardiovascular health</strong></li>
                 <li>Leveraging large-scale clinical datasets, deep learning, and scalable computational infrastructure to bridge AI research and clinical practice: more precise disease characterization, personalized risk assessment, and data-driven healthcare decision-making</li>
@@ -91,28 +91,19 @@
           </div>
 
           <div class="timeline-item">
-            <div class="timeline-date">Aug 2024 &ndash; 2026</div>
+            <div class="timeline-date">Aug 2024 &ndash; Oct 2026</div>
             <div class="timeline-content">
-              <h4>ML Research Scientist &mdash; Graduate Researcher (NSF + IBM GOALI)</h4>
-              <h5>University of Louisville &bull; Louisville, KY</h5>
+              <h4>AI Engineer (GRA)</h4>
+              <h5>IBM-UofL &middot; Full-time &bull; Kentucky, United States &middot; Hybrid</h5>
               <ul>
-                <li>Built <strong>CF-MARL-SMV2D</strong>, a multi-agent causal RL framework for semiconductor defect root-cause analysis on <strong>5,173 real-world records (29 features)</strong>; reduced Structural Hamming Distance by <strong>62.5%</strong> over the best baseline, achieving <strong>0.93 TPR, 0.04 FDR, and 96.1% downstream defect prediction accuracy</strong>, outperforming <strong>8 SOTA methods</strong> (NOTEARS, DAGMA, ALIAS, etc.)</li>
-                <li>Designed <strong>LGRGANN + WBO-CIMP</strong>, a GAN-augmented label reconstruction + Bayesian optimization pipeline for defect disposition under <strong>20%+ missing labels</strong> and <strong>5&ndash;10&times; asymmetric misclassification costs</strong>; improved Scrap-class F1 from 0.76 to <strong>0.92 (+21%)</strong> and reduced expected cost by <strong>25.3%</strong> (validated across n=50 runs: 10 seeds &times; 5 temporal folds)</li>
-                <li>Engineered <strong>LHAC</strong>, a lexicographic dual-agent deep RL scheduler for server-to-cell assignment across <strong>4 test banks &times; 14 cells</strong>; achieved <strong>98.5% completion / 1.4% tardiness</strong> deterministically, and outperformed GA+CPLEX by up to <strong>53 percentage points</strong> under stochastic arrivals, processing noise, and 20% cell disruptions</li>
-                <li>Developed <strong>HMARL</strong>, a hierarchical multi-agent RL system for distributed production coordination; achieved <strong>8.08% cost reduction</strong> (within 0.44% of ILP) with <strong>&lt;0.01s inference vs. 83.4s (8,340&times; speedup)</strong>; scaled to <strong>500 orders at 87.5% on-time delivery in &lt;8s</strong> where ILP becomes computationally intractable</li>
-                <li>Built a <strong>Hybrid RL+CPLEX warm-start pipeline</strong> feeding trained LHAC policies as feasible initial solutions to a CPLEX MIP solver, recovering additional server placements on capacity-stressed instances where RL-only completion dropped to 93%</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">Aug 2023 &ndash; Dec 2023</div>
-            <div class="timeline-content">
-              <h4>Senior Research Associate</h4>
-              <h5>Indian Institute of Management (IIM) Ahmedabad &bull; Gujarat, India</h5>
-              <ul>
-                <li>Developed ML/DL pricing optimization and demand forecasting models on live transactional data for <strong>Nykaa ($7B+ market cap)</strong>, India's largest beauty e-commerce platform, under Prof. Indranil Bose</li>
-                <li>Engineered customer segmentation pipelines using clustering and classification on <strong>500K+ transaction records</strong>, informing targeted marketing strategy that improved campaign targeting precision</li>
+                <li>Deployed a three-level closed-loop AI decision platform in production at IBM Poughkeepsie, cutting causal-graph error 62.5% versus eight state-of-the-art baselines at 96.1% decision accuracy, by fusing counterfactual multi-agent RL, constraint-aware RL scheduling and multi-site MARL.</li>
+                <li>Raised scheduling completion to 98.5% with 60x to 110x faster inference and cut multi-site operating cost 8.1%, within 0.4% of the exact integer-programming benchmark, by designing a lexicographic hierarchical actor-critic and a hierarchical MARL coordinator.</li>
+                <li>Architected a production multi-agent healthcare platform with Gresham Smith and UofL Healthcare, sustaining roughly 500 concurrent sessions, 100,000 governed tool calls per day and over 99.9% availability across 10 to 12 agents and 30 to 40 MCP tools on PHI.</li>
+                <li>Raised grounded-answer accuracy from 78% to 92% and cut expert research time 43% on that engagement, by building a RAG and knowledge-graph assistant with hybrid retrieval, reranking, enforced citations and automated faithfulness evaluation.</li>
+                <li>Held over 99% authorization and audit coverage across 1 to 2 million agent operations with zero unauthorized accesses in 2,000+ negative tests, by implementing OAuth 2.0 token exchange, scoped delegation, RBAC/ABAC and HIPAA and NIST 800-53 audit logging.</li>
+                <li>Cut model-release cycles from three weeks to five days and production defects 35%, by standardizing FastAPI services, golden-dataset regression gates, MLflow tracking, Docker packaging and canary rollout on Kubernetes.</li>
+                <li>Improved video-generation FVD roughly 15 to 25% over the pretrained baseline, by fine-tuning latent video diffusion transformers on 100K to 500K clips across 16 to 32 GPUs and 2 to 4 nodes with FSDP, DeepSpeed ZeRO-3 and NCCL.</li>
+                <li>Improved LLM task success from 58% to 72% and cut reward-versus-task mismatch 35%, by training a reward model on 30K preference pairs and controlling reward hacking with KL regularization, reward ensembles and verifier rewards.</li>
               </ul>
             </div>
           </div>
@@ -121,10 +112,28 @@
             <div class="timeline-date">Feb 2024 &ndash; Jun 2024</div>
             <div class="timeline-content">
               <h4>AI Consultant</h4>
-              <h5>Hope and Dreams Trust (Education NGO) &bull; Uttar Pradesh, India</h5>
+              <h5>Hope and Dreams Trust</h5>
               <ul>
-                <li>Built NLP-driven predictive analytics pipelines for scholarship targeting and student outreach across <strong>1,000+ beneficiaries</strong></li>
-                <li>Developed automated reporting tools that <strong>reduced manual data processing time by 40%</strong></li>
+                <li>Cut document-processing time 72% across 100,000+ scholarship application, academic, financial and identity records, by building an OCR, semantic-classification and schema-driven entity-extraction pipeline on FastAPI with bounding-box provenance and risk-based human-review routing.</li>
+                <li>Raised retrieval recall from 68% to 87% on a golden query-to-evidence set, by combining BM25 and dense retrieval with reciprocal rank fusion, metadata filtering, structure-aware chunking and second-stage reranking.</li>
+                <li>Cut model and index refresh from two days to three hours and saved 18+ review hours weekly, by automating a versioned training pipeline on AWS SageMaker, Glue, SQL and MLflow with data-quality gates, incremental re-indexing and automatic regression comparison against production.</li>
+                <li>Sustained 99.9% availability and cut p95 inference latency 38%, by moving OCR to asynchronous queue workers, persisting models at worker start, adding version-keyed Redis caching, batching embeddings and autoscaling each service on its own workload signal in Kubernetes.</li>
+                <li>Detected 7% model drift within 24 hours and cut incident diagnosis from six hours to under one, by instrumenting feature-distribution monitoring, data-quality checks, structured logging and automated alerting.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Aug 2023 &ndash; Dec 2023</div>
+            <div class="timeline-content">
+              <h4>Senior AI Research Associate</h4>
+              <h5>Indian Institute of Management Ahmedabad &middot; Full-time &bull; Gujarat, India &middot; Hybrid</h5>
+              <ul>
+                <li>Improved demand-forecast MAPE from roughly 22% to 13% across 500,000+ live transactions (Nykaa) and 500+ product categories on an industry research engagement with Nykaa, by engineering lag, rolling, price, promotion and hierarchical category features and ensembling gradient-boosted and time-series models under rolling-origin backtesting.</li>
+                <li>Removed a systematic downward forecast bias, by separating genuine zero demand from stockout-driven zero sales and reconciling SKU forecasts against category-level totals.</li>
+                <li>Built a synthetic evaluation corpus of 100K to 500K multi-turn conversations spanning 100 to 300 labelled intents, by generating from structured persona and scenario templates including adversarial and underspecified cases.</li>
+                <li>Reached roughly 75 to 85% agreement with human preference judgments and 0.80 to 0.90 Spearman correlation with the reference ranking, by implementing ELO-style pairwise evaluation with randomized position order, hidden model identity and difficulty-stratified comparisons.</li>
+                <li>Closed the synthetic-to-real gap to a real-versus-synthetic discrimination AUROC of roughly 0.50 to 0.60, by measuring Jensen-Shannon divergence and Wasserstein distance per intent and iteratively resampling generation toward the target distribution.</li>
               </ul>
             </div>
           </div>
@@ -132,24 +141,30 @@
           <div class="timeline-item">
             <div class="timeline-date">Aug 2019 &ndash; Jul 2023</div>
             <div class="timeline-content">
-              <h4>Assistant Professor, School of Computer Science</h4>
-              <h5>UPES Dehradun &bull; Uttarakhand, India</h5>
+              <h4>Applied AI Researcher</h4>
+              <h5>UPES &middot; Full-time &bull; Uttarakhand, India &middot; On-site</h5>
               <ul>
-                <li>Designed and delivered <strong>ML, Deep Learning, NLP, and Compiler Design</strong> curricula across 8 semesters to <strong>400+ students</strong>; supervised 8 capstone projects, 2 resulting in peer-reviewed conference publications</li>
-                <li>Built a deep-learning <strong>Vocal Psychiatric Simulator</strong> for public speaking anxiety treatment, adopted by the university counseling center (published at ICIVC 2021)</li>
-                <li>Filed <strong>3 Government of India software copyrights</strong> for original ML tools</li>
+                <li>Achieved roughly 0.92 ROC-AUC and cut manual investigation workload 35% on 5 to 10 million CMS Medicare claim lines, by combining gradient-boosted risk scoring, unsupervised anomaly detection and provider-beneficiary graph analysis with a policy-grounded LLM explanation layer.</li>
+                <li>Improved CT segmentation to roughly 0.90 to 0.92 mean Dice across 15,000 to 20,000 studies and reached 0.94 to 0.96 patient-level AUROC on 5,000 to 8,000 whole-slide images, in a UPES and AIIMS Rishikesh clinical AI collaboration using PyTorch, MONAI, DICOMweb, OpenSlide and attention-based multiple-instance learning.</li>
+                <li>Cut 15-minute-ahead load-forecast RMSE 18% and simulated DER operating cost 8% while holding over 99% of bus voltages in range, by building AI forecasting and constrained dispatch validated on IEEE 13 to 123-node feeders and IEEE 14 to 118-bus cases in pandapower and OpenDSS.</li>
+                <li>Reached roughly 85 to 91% end-to-end accuracy on grid-operations queries, by building a retrieval-augmented operator assistant that turns questions into schema-validated power-flow and contingency function calls so numbers come from simulators, not the model.</li>
+                <li>Achieved roughly 0.91 to 0.94 macro AUROC on 20,000 to 100,000 12-lead ECG recordings, 3 to 5 points over a CNN baseline, by building filtering, beat-detection and augmentation pipelines feeding 1D ResNet and self-supervised transformer encoders.</li>
+                <li>Improved degraded-visibility detection recall 10 to 15 points over RGB-only perception at 20 to 30 FPS, by engineering ROS 2 and PX4 RGB-thermal fusion on 8 to 12 Jetson Orin UAV platforms with CUDA and TensorRT across 300 to 500 flight hours.</li>
+                <li>Raised conversational task accuracy from 74% to 91% and cut response latency 58%, by applying transformer models, retrieval augmentation, intent routing and inference optimization.</li>
+                <li>Shipped five AI systems to 400+ users and secured three Government of India software copyrights, by leading 10 applied-AI programs and eight technical teams.</li>
               </ul>
             </div>
           </div>
 
           <div class="timeline-item">
-            <div class="timeline-date">Aug 2018 &ndash; May 2019</div>
+            <div class="timeline-date">May 2018 &ndash; Jul 2019</div>
             <div class="timeline-content">
-              <h4>Project Scientist</h4>
-              <h5>Indian Institute of Remote Sensing (IIRS), ISRO &bull; Uttarakhand, India</h5>
+              <h4>Scientist (D)</h4>
+              <h5>Indian Institute of Remote Sensing (IIRS), Indian Space Research Organization (ISRO) &bull; Uttarakhand, India &middot; On-site</h5>
               <ul>
-                <li>Developed a <strong>SAR-optical data fusion pipeline</strong> (Sentinel-1 + Sentinel-2) for human settlement detection</li>
-                <li>Improved class separability from <strong>TD=1.025 to TD=1.93 (+88%)</strong>, achieving <strong>92% classification accuracy (&kappa;=0.90)</strong> on a government-funded geospatial project</li>
+                <li>Worked as a Scientist at India's national space agency (ISRO), developing machine learning models for geospatial intelligence and remote sensing data analysis.</li>
+                <li>Applied ArcGIS, remote sensing pipelines, and ML algorithms to extract actionable insights from satellite imagery.</li>
+                <li>Developed a SAR-optical data fusion pipeline (Sentinel-1 + Sentinel-2) for human settlement detection; improved class separability from TD=1.025 to TD=1.93 (+88%), achieving 92% classification accuracy (&kappa;=0.90) on government-funded geospatial project</li>
               </ul>
             </div>
           </div>
@@ -157,11 +172,14 @@
           <div class="timeline-item">
             <div class="timeline-date">Jun 2016 &ndash; Jul 2017</div>
             <div class="timeline-content">
-              <h4>System Analyst</h4>
-              <h5>Maven General Contracting L.L.C. &bull; Abu Dhabi, UAE</h5>
+              <h4>Data Scientist</h4>
+              <h5>Maven General Contracting L.L.C. &middot; Full-time &bull; Abu Dhabi Emirate, United Arab Emirates &middot; On-site</h5>
               <ul>
-                <li>Built data-driven procurement and cost forecasting models for construction operations across <strong>10+ active sites</strong>; reduced cost variance by <strong>18%</strong></li>
-                <li>Developed automated analytics dashboards improving project tracking efficiency</li>
+                <li>Achieved 92% predictive-maintenance accuracy and cut unplanned equipment downtime 18%, supporting roughly AED 3.5 million in annual savings, by engineering vibration, thermal, electrical and maintenance-history features into gradient-boosted failure models with time-separated validation and leakage control.</li>
+                <li>Surfaced developing failures with no labelled precedent, by adding an asset-level anomaly layer over per-equipment baselines and tuning alert thresholds on warning lead time rather than classification accuracy alone.</li>
+                <li>Cut the time from detecting abnormal equipment behaviour to initiating the right maintenance action 70%, by exposing risk scores through REST APIs and building a ranked fleet dashboard with feature-level explanations, baseline comparisons and recommended actions.</li>
+                <li>Improved demand and resource forecast accuracy 15% and cut planning time from two days to three hours, by automating Python and SQL feature, training, validation and inference pipelines.</li>
+                <li>Cut data-processing latency from 24 hours to 40 minutes at 99.5% pipeline reliability, by moving to incremental processing with automated validation.</li>
               </ul>
             </div>
           </div>
